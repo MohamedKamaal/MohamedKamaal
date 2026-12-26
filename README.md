@@ -26,8 +26,8 @@ I'm a passionate **Back-End Developer** with a strong focus on building **RESTfu
 - 💊 [Pharmacy Management System](https://github.com/MohamedKamaal/pharmacy-management-api) – Inventory tracking, prescriptions, and reports.
 
 📫 **Let’s Connect**
-- [LinkedIn](https://www.linkedin.com/in/mohamedkamal-back-en)
-- [Portfolio Website](https://mohamedkamalportfolio.netlify.app/)
+- [LinkedIn](https://www.linkedin.com/in/mohamedkamal-backend/)
+- [Portfolio Website](https://mohamedkamaal.github.io/Portfolio/)
 
 ---
 
