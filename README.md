@@ -1,26 +1,85 @@
-# Hi, I'm Mohamed Kamaal 👋
 
-I'm a passionate **Back-End Developer** with a strong focus on building **RESTful APIs** using Python, Django, and Django REST Framework. I enjoy crafting clean, scalable, and testable code while continuously learning and improving.
+# Hi, I'm Mohamed Kamal 👋
 
-💻 **What I Do**
-- Build and maintain REST APIs using **Django & DRF**
-- Use **Django templates** to build basic frontend interfaces for projects
-- Design robust database schemas with **PostgreSQL**
-- Write clean, tested, and optimized code using **pytest**, **Factory Boy**, and **TDD**
-- Deploy and experiment with **AWS (EC2, S3)** for learning cloud deployment
-- Work with **Linux/WSL**, **Git**, and **GitHub** for version control and CLI-based workflows
+I'm a Backend Engineer specializing in **Python**, **Django**, and **Django REST Framework**, with experience building scalable APIs, SaaS applications, and third-party integrations. I enjoy designing clean architectures, solving backend problems, and writing maintainable, well-tested code.
 
-🧠 **Currently Exploring**
-- Caching with **Redis**
-- Asynchronous tasks using **Celery**
-- Best practices for **System Design** and **API scalability**
-- Web Security and performance optimization
+## 💻 What I Build
 
-🛠️ **Other Tools**
-- Basic front-end skills with **HTML**, **CSS**, and **JavaScript**
-- Experience using **Tailwindcss** for UI layouts
+- RESTful APIs with Django & Django REST Framework
+- Authentication & Authorization (JWT, OAuth 2.0, Google OIDC)
+- Multi-tenant SaaS applications
+- Third-party integrations (Google Calendar, Stripe, Email services)
+- Asynchronous workflows with Celery & Redis
+- Relational database design with PostgreSQL
+- Clean, modular service-oriented backend architectures
+
+## 🧪 Engineering Practices
+
+- Test-driven development with **pytest** and **Factory Boy**
+- API documentation with **OpenAPI / Swagger**
+- Git & GitHub workflows
+- Performance optimization and database query tuning
+- Logging, monitoring, and debugging
+- Docker and GitHub Actions (CI)
+
+## 🌱 Currently Learning
+
+- Distributed systems and scalable backend architectures
+- System Design
+- Advanced caching strategies with Redis
+- Cloud deployment and infrastructure
+- Observability and production monitoring
+
+## 🛠️ Technologies
+
+**Languages**
+
+- Python
+- SQL
+- JavaScript
+
+**Backend**
+
+- Django
+- Django REST Framework
+- PostgreSQL
+- Redis
+- Celery
+
+**Frontend**
+
+- HTML
+- CSS
+- JavaScript
+- Tailwind CSS
+- Django Templates
+
+**Tools**
+
+- Git
+- GitHub
+- Docker
+- GitHub Actions
+- Linux / WSL
+- Postman
+
+## 📌 Featured Projects
+
+### MeetU *(In Progress)*
+A Calendly-inspired scheduling platform featuring Google OAuth, Google Calendar synchronization, availability calculation, booking management, email notifications, Redis caching, and Celery-powered background tasks.
+
+### Blogging Platform API
+REST API supporting articles, comments, bookmarks, reactions, and social features.
+
+### E-commerce API
+Backend for an online store with product catalog, shopping cart, inventory management, authentication, and payment integration.
+
+### Pharmacy Management System
+Inventory management, prescriptions, reporting, and pharmacy operations built with Django.
+
 
 📚 **Featured Projects**
+- 📅 [MeetU](https://github.com/MohamedKamaal/Meetu) 
 - 📝 [Blogging Platform API](https://github.com/MohamedKamaal/BlogRestAPI) – Articles, claps, comments, bookmarks, and followers.
 - 🛒 [E-commerce API](https://github.com/MohamedKamaal/e-commerce-api) – Shopping cart, payments, and inventory management.
 - 💊 [Pharmacy Management System](https://github.com/MohamedKamaal/pharmacy-management-api) – Inventory tracking, prescriptions, and reports.
