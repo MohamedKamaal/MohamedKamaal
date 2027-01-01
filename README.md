@@ -1,177 +1,91 @@
-
 # Hi, I'm Mohamed Kamal 👋
 
-Backend Engineer specializing in **Python**, **Django**, and **Django REST Framework**, with professional experience building production SaaS applications, scalable REST APIs, OAuth integrations, payment systems, and distributed backend services.
+**Backend Engineer** · Django · DRF · SaaS · OAuth2 · Stripe
 
-I enjoy designing reliable backend systems, integrating complex third-party APIs, and building software that is clean, maintainable, and ready for production.
+[![Portfolio](https://img.shields.io/badge/Portfolio-mohamedkamaal.github.io-blue)](https://mohamedkamaal.github.io/Portfolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-mohamedkamal--backend-0A66C2?logo=linkedin)](https://www.linkedin.com/in/mohamedkamal-backend/)
+[![Email](https://img.shields.io/badge/Email-muhamedkamal@outlook.com-D14836?logo=gmail)](mailto:muhamedkamal@outlook.com)
+
+Backend Engineer with 1.5+ years of professional experience building **production SaaS platforms** using Python, Django, and Django REST Framework. I focus on scalable API architecture, OAuth2 integrations, subscription billing, and asynchronous processing with Celery and Redis.
 
 ---
 
 ## 🚀 What I Build
 
-- Scalable REST APIs with Django & Django REST Framework
-- Multi-tenant SaaS platforms
-- Authentication & Authorization (JWT, OAuth2, Google OAuth)
-- Third-party integrations (Google APIs, Stripe, Shopify, WooCommerce, Meta, Reddit, YouTube, Pinterest)
-- Asynchronous processing using Celery & Redis
-- PostgreSQL database design and optimization
-- Subscription billing with Stripe
-- Production-ready backend architectures
-- Automated testing and CI/CD pipelines
-
----
-
-## 🏗 Engineering Practices
-
-- Clean Architecture & Service Layer pattern
-- REST API Design
-- Pytest, Factory Boy & Mocking
-- OpenAPI / Swagger Documentation
-- Docker & GitHub Actions
-- Background Processing with Celery
-- PostgreSQL Query Optimization
-- Git-based collaborative development
-- Logging, debugging, and production maintenance
+- **REST APIs** with Django & DRF — auth, permissions, versioning, OpenAPI docs
+- **Multi-tenant SaaS platforms** — workspaces, roles, scoped querysets
+- **Third-party integrations** — Google APIs, Stripe, Shopify, WooCommerce, Meta, Reddit, Pinterest, YouTube
+- **Async workflows** — Celery + Redis for reminders, sync jobs, retries
+- **Subscription billing** — Stripe subscriptions, trials, invoices, webhooks, plan limits
+- **Production systems** — Docker, CI/CD, PostgreSQL tuning, Pytest + Factory Boy
 
 ---
 
 ## 🛠 Tech Stack
 
-### Languages
-
-- Python
-- SQL
-- JavaScript
-
-### Backend
-
-- Django
-- Django REST Framework
-- PostgreSQL
-- Redis
-- Celery
-- JWT
-- OAuth2
-
-### DevOps
-
-- Docker
-- GitHub Actions
-- Linux
-- Git
-- Nginx
-- Gunicorn
-
-### APIs & Integrations
-
-- Google Calendar API
-- Google OAuth
-- Stripe
-- Shopify
-- WooCommerce
-- Google Ads
-- YouTube Analytics
-- Meta
-- Pinterest Ads
-- Reddit Ads
+**Languages** · Python · SQL · JavaScript  
+**Backend** · Django · DRF · PostgreSQL · Redis · Celery · JWT · OAuth2  
+**DevOps** · Docker · GitHub Actions · Linux · Git · Nginx · Gunicorn  
+**Integrations** · Google Calendar · Google OAuth · Stripe · Shopify · WooCommerce · Google Ads · YouTube · Meta · Pinterest · Reddit
 
 ---
 
-# 📌 Featured Projects
+## 📌 Featured Projects
 
-## 📅 MeetU
+### 📅 MeetU — Appointment Scheduling Platform
 
-A Calendly-inspired scheduling platform built with Django REST Framework.
+Calendly-inspired scheduling platform with Google Calendar sync and an availability engine.
 
-### Highlights
+- Google OAuth2 + JWT authentication
+- Availability calculation with time zones and buffers
+- Google Calendar sync via FreeBusy API
+- Celery + Redis for async reminders
+- Docker, Pytest, OpenAPI docs
 
-- Google OAuth2 authentication
-- Google Calendar synchronization
-- Availability calculation engine
-- Booking management
-- JWT Authentication
-- Email notifications
-- Redis caching
-- Celery background jobs
-- Docker
-- Pytest
-- OpenAPI documentation
+**Architecture:** `Client → Django REST API → PostgreSQL / Redis → Celery → Google Calendar API`
 
-🔗 Repository:
-https://github.com/MohamedKamaal/Meetu
+🔗 [Repository](https://github.com/MohamedKamaal/Meetu)
 
 ---
 
-## 📊 AKM Analytics
+### 📊 AKM Analytics — Marketing Analytics Platform
 
-Production SaaS analytics platform integrating multiple advertising and e-commerce providers.
+Production SaaS aggregating marketing data from multiple advertising and e-commerce providers.
 
-### Contributions
-
-- OAuth2 authentication services
-- Google Ads integrations
-- Shopify integration
-- WooCommerce integration
-- Meta integration
-- Reddit Ads integration
-- Pinterest Ads integration
-- Stripe subscription billing
-- Reporting pipelines
+- OAuth2 authentication services for 8+ platforms
+- Google Ads, Shopify, WooCommerce, Meta, Reddit, Pinterest integrations
+- Stripe subscription billing (trials, invoices, webhooks, plan limits)
+- Reporting pipelines powering Looker Studio dashboards
 - Celery background processing
 
----
-
-## 📱 AKM Social
-
-Production multi-tenant social media management SaaS.
-
-### Contributions
-
-- REST API development
-- Workspace-based authorization
-- Authentication & permissions
-- Multi-tenant architecture
-- PostgreSQL
-- Redis
-- Celery
-- Automated testing
-- Third-party integrations
+> 🔒 Private production codebase
 
 ---
 
-## 📈 GitHub Stats
+### 📱 AKM Social — Multi-tenant Social Media Management SaaS
 
-- Production SaaS Development
-- Backend Engineering
-- REST APIs
-- OAuth2 & Authentication
-- Third-party Integrations
-- Background Processing
-- PostgreSQL
-- Docker
-- Automated Testing
+Production multi-tenant platform for managing social media across organizations.
+
+- REST API development and maintenance
+- Workspace-based authorization and permissions
+- Authentication, multi-tenant architecture
+- PostgreSQL, Redis, Celery
+- Automated testing and third-party integrations
+
+> 🔒 Private production codebase
+
+---
+
+## 🔭 Currently
+
+- Building production SaaS integrations at **Multi-Marketer**
+- Exploring **system design**, **distributed systems**, and **Kubernetes**
+- Open to **Backend Engineer** roles — remote or Alexandria, Egypt
 
 ---
 
 ## 📫 Connect
 
-- 💼 LinkedIn  
-  https://www.linkedin.com/in/mohamedkamal-backend/
-
-- 🌐 Portfolio  
-  https://mohamedkamaal.github.io/Portfolio/
-
-- 📧 Email  
-  muhamedkamal@outlook.com
-
-📚 **Featured Projects**
-- 📅 [MeetU](https://github.com/MohamedKamaal/Meetu) 
-
-📫 **Let’s Connect**
-- [LinkedIn](https://www.linkedin.com/in/mohamedkamal-backend/)
-- [Portfolio Website](https://mohamedkamaal.github.io/Portfolio/)
-
----
-
-> “Experience is the name everyone gives to their mistakes.” — Oscar Wilde
-
+- 💼 [LinkedIn](https://www.linkedin.com/in/mohamedkamal-backend/)
+- 🌐 [Portfolio](https://mohamedkamaal.github.io/Portfolio/)
+- 📧 [muhamedkamal@outlook.com](mailto:muhamedkamal@outlook.com)
