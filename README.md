@@ -1,88 +1,171 @@
 
 # Hi, I'm Mohamed Kamal 👋
 
-I'm a Backend Engineer specializing in **Python**, **Django**, and **Django REST Framework**, with experience building scalable APIs, SaaS applications, and third-party integrations. I enjoy designing clean architectures, solving backend problems, and writing maintainable, well-tested code.
+Backend Engineer specializing in **Python**, **Django**, and **Django REST Framework**, with professional experience building production SaaS applications, scalable REST APIs, OAuth integrations, payment systems, and distributed backend services.
 
-## 💻 What I Build
+I enjoy designing reliable backend systems, integrating complex third-party APIs, and building software that is clean, maintainable, and ready for production.
 
-- RESTful APIs with Django & Django REST Framework
-- Authentication & Authorization (JWT, OAuth 2.0, Google OIDC)
-- Multi-tenant SaaS applications
-- Third-party integrations (Google Calendar, Stripe, Email services)
-- Asynchronous workflows with Celery & Redis
-- Relational database design with PostgreSQL
-- Clean, modular service-oriented backend architectures
+---
 
-## 🧪 Engineering Practices
+## 🚀 What I Build
 
-- Test-driven development with **pytest** and **Factory Boy**
-- API documentation with **OpenAPI / Swagger**
-- Git & GitHub workflows
-- Performance optimization and database query tuning
-- Logging, monitoring, and debugging
-- Docker and GitHub Actions (CI)
+- Scalable REST APIs with Django & Django REST Framework
+- Multi-tenant SaaS platforms
+- Authentication & Authorization (JWT, OAuth2, Google OAuth)
+- Third-party integrations (Google APIs, Stripe, Shopify, WooCommerce, Meta, Reddit, YouTube, Pinterest)
+- Asynchronous processing using Celery & Redis
+- PostgreSQL database design and optimization
+- Subscription billing with Stripe
+- Production-ready backend architectures
+- Automated testing and CI/CD pipelines
 
-## 🌱 Currently Learning
+---
 
-- Distributed systems and scalable backend architectures
-- System Design
-- Advanced caching strategies with Redis
-- Cloud deployment and infrastructure
-- Observability and production monitoring
+## 🏗 Engineering Practices
 
-## 🛠️ Technologies
+- Clean Architecture & Service Layer pattern
+- REST API Design
+- Pytest, Factory Boy & Mocking
+- OpenAPI / Swagger Documentation
+- Docker & GitHub Actions
+- Background Processing with Celery
+- PostgreSQL Query Optimization
+- Git-based collaborative development
+- Logging, debugging, and production maintenance
 
-**Languages**
+---
+
+## 🛠 Tech Stack
+
+### Languages
 
 - Python
 - SQL
 - JavaScript
 
-**Backend**
+### Backend
 
 - Django
 - Django REST Framework
 - PostgreSQL
 - Redis
 - Celery
+- JWT
+- OAuth2
 
-**Frontend**
+### DevOps
 
-- HTML
-- CSS
-- JavaScript
-- Tailwind CSS
-- Django Templates
-
-**Tools**
-
-- Git
-- GitHub
 - Docker
 - GitHub Actions
-- Linux / WSL
-- Postman
+- Linux
+- Git
+- Nginx
+- Gunicorn
 
-## 📌 Featured Projects
+### APIs & Integrations
 
-### MeetU *(In Progress)*
-A Calendly-inspired scheduling platform featuring Google OAuth, Google Calendar synchronization, availability calculation, booking management, email notifications, Redis caching, and Celery-powered background tasks.
+- Google Calendar API
+- Google OAuth
+- Stripe
+- Shopify
+- WooCommerce
+- Google Ads
+- YouTube Analytics
+- Meta
+- Pinterest Ads
+- Reddit Ads
 
-### Blogging Platform API
-REST API supporting articles, comments, bookmarks, reactions, and social features.
+---
 
-### E-commerce API
-Backend for an online store with product catalog, shopping cart, inventory management, authentication, and payment integration.
+# 📌 Featured Projects
 
-### Pharmacy Management System
-Inventory management, prescriptions, reporting, and pharmacy operations built with Django.
+## 📅 MeetU
 
+A Calendly-inspired scheduling platform built with Django REST Framework.
+
+### Highlights
+
+- Google OAuth2 authentication
+- Google Calendar synchronization
+- Availability calculation engine
+- Booking management
+- JWT Authentication
+- Email notifications
+- Redis caching
+- Celery background jobs
+- Docker
+- Pytest
+- OpenAPI documentation
+
+🔗 Repository:
+https://github.com/MohamedKamaal/Meetu
+
+---
+
+## 📊 AKM Analytics
+
+Production SaaS analytics platform integrating multiple advertising and e-commerce providers.
+
+### Contributions
+
+- OAuth2 authentication services
+- Google Ads integrations
+- Shopify integration
+- WooCommerce integration
+- Meta integration
+- Reddit Ads integration
+- Pinterest Ads integration
+- Stripe subscription billing
+- Reporting pipelines
+- Celery background processing
+
+---
+
+## 📱 AKM Social
+
+Production multi-tenant social media management SaaS.
+
+### Contributions
+
+- REST API development
+- Workspace-based authorization
+- Authentication & permissions
+- Multi-tenant architecture
+- PostgreSQL
+- Redis
+- Celery
+- Automated testing
+- Third-party integrations
+
+---
+
+## 📈 GitHub Stats
+
+- Production SaaS Development
+- Backend Engineering
+- REST APIs
+- OAuth2 & Authentication
+- Third-party Integrations
+- Background Processing
+- PostgreSQL
+- Docker
+- Automated Testing
+
+---
+
+## 📫 Connect
+
+- 💼 LinkedIn  
+  https://www.linkedin.com/in/mohamedkamal-backend/
+
+- 🌐 Portfolio  
+  https://mohamedkamaal.github.io/Portfolio/
+
+- 📧 Email  
+  muhamedkamal@outlook.com
 
 📚 **Featured Projects**
 - 📅 [MeetU](https://github.com/MohamedKamaal/Meetu) 
-- 📝 [Blogging Platform API](https://github.com/MohamedKamaal/BlogRestAPI) – Articles, claps, comments, bookmarks, and followers.
-- 🛒 [E-commerce API](https://github.com/MohamedKamaal/e-commerce-api) – Shopping cart, payments, and inventory management.
-- 💊 [Pharmacy Management System](https://github.com/MohamedKamaal/pharmacy-management-api) – Inventory tracking, prescriptions, and reports.
 
 📫 **Let’s Connect**
 - [LinkedIn](https://www.linkedin.com/in/mohamedkamal-backend/)
